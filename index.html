@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Paradise</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Portal Paradise</h1>
+    <p>Tu destino de descanso en Santiago de Tolú, Sucre, Colombia</p>
+  </header>
+
+  <section id="alojamiento">
+    <h2>Alojamiento</h2>
+    <ul>
+      <li><strong>Suite Amore:</strong> Cama matrimonial, cocina, baño privado</li>
+      <li><strong>Cabaña Saris:</strong> 2 habitaciones (3 camas y 1 cama), cocina, baño</li>
+      <li><strong>Cabaña Anita:</strong> 2 habitaciones (3 camas y 1 cama), cocina, baño</li>
+      <li><strong>Cabaña Betulia:</strong> 2 habitaciones (3 camas y 1 cama), cocina, baño</li>
+      <li><strong>Loft (provisional):</strong> Salón grupal, comedor grande, cocina, 10 camas, 2 baños</li>
+    </ul>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <ul>
+      <li>Piscina para adultos y niños</li>
+      <li>Kiosco de dos pisos</li>
+      <li>Parqueadero privado</li>
+      <li>Sala de realidad virtual y videojuegos</li>
+      <li>Zona de eventos y días de sol</li>
+    </ul>
+  </section>
+
+  <section id="disponibilidad">
+    <h2>Disponibilidad</h2>
+    <iframe src="https://calendar.google.com/calendar/embed?src=tu_calendario_publico_google" style="border: 0" width="100%" height="600" frameborder="0" scrolling="no"></iframe>
+  </section>
+
+  <section id="reserva">
+    <h2>Reserva por WhatsApp</h2>
+    <form onsubmit="enviarReserva(); return false;">
+      <label>Nombre:</label><br />
+      <input type="text" id="nombre" required /><br />
+      <label>Fecha:</label><br />
+      <input type="date" id="fecha" required /><br />
+      <label>Personas:</label><br />
+      <input type="number" id="personas" min="1" required /><br />
+      <label>Servicio:</label><br />
+      <input type="text" id="servicio" required /><br />
+      <button type="submit">Reservar</button>
+    </form>
+  </section>
+
+  <section id="ubicacion">
+    <h2>Ubicación</h2>
+    <iframe src="https://www.google.com/maps?q=Santiago+de+Tol%C3%BA,+Sucre,+Colombia&output=embed" width="100%" height="300" frameborder="0" allowfullscreen></iframe>
+  </section>
+
+  <footer>
+    <p>Contacto: +57 313 5247363 | portalparadisetolu@gmail.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
